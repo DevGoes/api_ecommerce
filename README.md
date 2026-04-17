@@ -12,7 +12,6 @@ clientes, categorias, produtos, pedidos e pagamentos.
 - PHP **8.3+**
 - Composer **2.x**
 - PostgreSQL **13+**
-- Extensões PHP: `pdo_pgsql`, `bcmath`, `mbstring`, `openssl`
 
 ### 1. Instalar dependências
 
